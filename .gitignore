@@ -1,0 +1,4 @@
+.vercel/
+src/warehouse_astar/build/
+node_modules/
+.env.local
